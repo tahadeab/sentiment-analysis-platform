@@ -1,0 +1,93 @@
+version: '3.8'
+
+services:
+  # Backend API
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: sentiment-backend
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - DEBUG=false
+      - DATABASE_URL=sqlite+aiosqlite:///data/app.db
+      - REDIS_URL=redis://redis:6379/0
+      - MAX_UPLOAD_SIZE_MB=50
+      - SECRET_KEY=${SECRET_KEY:-change-me-in-production}
+      - LOG_LEVEL=INFO
+    volumes:
+      - ./data:/app/data
+      - ./uploads:/app/uploads
+      - ./exports:/app/exports
+      - ./models:/app/models
+      - ./logs:/app/logs
+    depends_on:
+      - redis
+    networks:
+      - sentiment-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  # Frontend (React)
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: sentiment-frontend
+    restart: unless-stopped
+    ports:
+      - "3000:80"
+    environment:
+      - REACT_APP_API_URL=http://localhost:8000/api/v1
+    depends_on:
+      - backend
+    networks:
+      - sentiment-network
+
+  # Redis for caching and queue
+  redis:
+    image: redis:7-alpine
+    container_name: sentiment-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - sentiment-network
+
+  # Celery Worker (optional - for background tasks)
+  # worker:
+  #   build:
+  #     context: ./backend
+  #     dockerfile: Dockerfile
+  #   container_name: sentiment-worker
+  #   restart: unless-stopped
+  #   command: celery -A app.core.celery worker --loglevel=info
+  #   environment:
+  #     - DEBUG=false
+  #     - DATABASE_URL=sqlite+aiosqlite:///data/app.db
+  #     - REDIS_URL=redis://redis:6379/0
+  #   volumes:
+  #     - ./data:/app/data
+  #     - ./uploads:/app/uploads
+  #     - ./exports:/app/exports
+  #     - ./models:/app/models
+  #   depends_on:
+  #     - redis
+  #     - backend
+  #   networks:
+  #     - sentiment-network
+
+volumes:
+  redis_data:
+
+networks:
+  sentiment-network:
+    driver: bridge

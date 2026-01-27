@@ -1,0 +1,16 @@
+review_id,product_id,user_id,review_text,review_date,rating,source
+1,SKU-001,usr_001,"المنتج رائع جداً و quality ممتازة، أنصح به بشدة",2025-01-15,5,website
+2,SKU-002,usr_002,"The delivery was fast but product quality is poor",2025-01-14,2,app
+3,SKU-001,usr_003,"خدمة العملاء سيئة جداً ولا أحد يرد",2025-01-13,1,website
+4,SKU-003,usr_004,"Amazing experience! Will buy again",2025-01-12,5,app
+5,SKU-002,usr_005,"السعر مناسب والتوصيل سريع",2025-01-11,4,website
+6,SKU-004,usr_006,"Not worth the money, very disappointed",2025-01-10,2,app
+7,SKU-001,usr_007,"ممتاز جداً ويعمل بكفاءة عالية",2025-01-09,5,website
+8,SKU-003,usr_008,"Good product but packaging was damaged",2025-01-08,3,app
+9,SKU-005,usr_009,"أسوأ منتج اشتريته في حياتي",2025-01-07,1,website
+10,SKU-004,usr_010,"Perfect! Exactly what I needed",2025-01-06,5,app
+11,SKU-002,usr_011,"جودة عالية والسعر معقول",2025-01-05,4,website
+12,SKU-001,usr_012,"Average product, nothing special",2025-01-04,3,app
+13,SKU-003,usr_013,"الشحن تأخر كثيراً والمنتج تالف",2025-01-03,2,website
+14,SKU-005,usr_014,"Excellent customer service!",2025-01-02,5,app
+15,SKU-004,usr_015,"لا بأس به لكن يحتاج تحسين",2025-01-01,3,website
