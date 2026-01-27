@@ -46,7 +46,7 @@ A powerful, interactive dashboard for sentiment analysis and topic modeling on c
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/sentiment-analysis-dashboard.git
+git clone https://github.com/tahadeab/sentiment-analysis-dashboard.git
 cd sentiment-analysis-dashboard
 
 # Copy environment file
