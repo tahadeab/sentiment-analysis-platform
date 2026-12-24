@@ -1,4 +1,6 @@
-# Γëí╞Æ├ä┬╗ Sentiment & Topic Analysis Dashboard
+![Project banner](docs/banner.svg)
+
+# ╬ô├½├¡Γò₧├åΓö£├ñΓö¼Γòù Sentiment & Topic Analysis Dashboard
 
 [![Frontend CI](https://github.com/tahadeab/sentiment-analysis-platform/actions/workflows/frontend-ci.yml/badge.svg)](https://github.com/tahadeab/sentiment-analysis-platform/actions/workflows/frontend-ci.yml)
 
@@ -8,34 +10,34 @@
 
 A powerful, interactive dashboard for sentiment analysis and topic modeling on customer reviews. Built with **FastAPI**, **React**, **Transformers**, and **BERTopic**.
 
-## ╬ô┬ú┬┐ Features
+## Γò¼├┤Γö¼├║Γö¼ΓöÉ Features
 
-### Γëí╞Æ├╢├¼ Analysis Capabilities
+### ╬ô├½├¡Γò₧├åΓö£ΓòóΓö£┬╝ Analysis Capabilities
 - **Sentiment Classification** - Positive / Neutral / Negative with confidence scores
 - **Topic Extraction** - Automatic topic discovery using BERTopic
 - **Multi-language Support** - Arabic and English text processing
 - **Time Series Analysis** - Track sentiment trends over time
 - **Keyword Extraction** - Identify important terms and phrases
 
-### Γëí╞Æ├┤├¿ Visualizations
+### ╬ô├½├¡Γò₧├åΓö£ΓöñΓö£┬┐ Visualizations
 - Interactive sentiment distribution charts
 - Topic prevalence bar charts
 - Time series trend analysis
 - Word clouds
 - N-gram analysis
 
-### Γëí╞Æ├┤├╝ File Support
+### ╬ô├½├¡Γò₧├åΓö£ΓöñΓö£Γò¥ File Support
 - CSV, JSON, Excel (XLSX/XLS)
 - PDF documents
 - Word documents (DOCX)
 - Plain text files
 
-### Γëí╞Æ├£├ç Deployment
+### ╬ô├½├¡Γò₧├åΓö£┬úΓö£├º Deployment
 - **Docker** - Full containerization with docker-compose
 - **CI/CD** - GitHub Actions for automated testing and deployment
 - **API** - RESTful API with OpenAPI/Swagger documentation
 
-## Γëí╞Æ├£├ç Quick Start
+## ╬ô├½├¡Γò₧├åΓö£┬úΓö£├º Quick Start
 
 ### Prerequisites
 - Docker & Docker Compose
@@ -60,7 +62,7 @@ docker-compose up --build
 - **Backend API**: http://localhost:8000
 - **API Documentation**: http://localhost:8000/docs
 
-## Γëí╞Æ├┤├╗ Usage
+## ╬ô├½├¡Γò₧├åΓö£ΓöñΓö£Γòù Usage
 
 ### Web Interface
 
@@ -94,22 +96,22 @@ curl -X POST "http://localhost:8000/api/v1/analyze" \
   -d '{"text":"This product is amazing!","language":"auto"}'
 ```
 
-## Γëí╞Æ├à├╣Γê⌐Γòò├à Architecture
+## ╬ô├½├¡Γò₧├åΓö£├áΓö£Γòú╬ô├¬ΓîÉ╬ô├▓├▓Γö£├á Architecture
 
 ```
-╬ô├╢├«╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ë     ╬ô├╢├«╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ë     ╬ô├╢├«╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ë
-╬ô├╢├⌐   Frontend      ╬ô├╢├⌐╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╗Γòó╬ô├╢├⌐   Backend API   ╬ô├╢├⌐╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╗Γòó╬ô├╢├⌐   NLP Pipeline  ╬ô├╢├⌐
-╬ô├╢├⌐   (React)       ╬ô├╢├⌐     ╬ô├╢├⌐   (FastAPI)     ╬ô├╢├⌐     ╬ô├╢├⌐   (Transformers)╬ô├╢├⌐
-╬ô├╢├╢╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├┐     ╬ô├╢├╢╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├┐     ╬ô├╢├╢╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├┐
-                               ╬ô├╢├⌐
-                               ╬ô├╗Γò¥
-                        ╬ô├╢├«╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ë
-                        ╬ô├╢├⌐   Database      ╬ô├╢├⌐
-                        ╬ô├╢├⌐   (SQLite/PG)   ╬ô├╢├⌐
-                        ╬ô├╢├╢╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├ç╬ô├╢├┐
+Γò¼├┤Γö£ΓòóΓö£┬½Γò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├½     Γò¼├┤Γö£ΓòóΓö£┬½Γò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├½     Γò¼├┤Γö£ΓòóΓö£┬½Γò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├½
+Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Frontend      Γò¼├┤Γö£ΓòóΓö£ΓîÉΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£Γòù╬ô├▓├│Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Backend API   Γò¼├┤Γö£ΓòóΓö£ΓîÉΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£Γòù╬ô├▓├│Γò¼├┤Γö£ΓòóΓö£ΓîÉ   NLP Pipeline  Γò¼├┤Γö£ΓòóΓö£ΓîÉ
+Γò¼├┤Γö£ΓòóΓö£ΓîÉ   (React)       Γò¼├┤Γö£ΓòóΓö£ΓîÉ     Γò¼├┤Γö£ΓòóΓö£ΓîÉ   (FastAPI)     Γò¼├┤Γö£ΓòóΓö£ΓîÉ     Γò¼├┤Γö£ΓòóΓö£ΓîÉ   (Transformers)Γò¼├┤Γö£ΓòóΓö£ΓîÉ
+Γò¼├┤Γö£ΓòóΓö£ΓòóΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£ΓöÉ     Γò¼├┤Γö£ΓòóΓö£ΓòóΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£ΓöÉ     Γò¼├┤Γö£ΓòóΓö£ΓòóΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£ΓöÉ
+                               Γò¼├┤Γö£ΓòóΓö£ΓîÉ
+                               Γò¼├┤Γö£Γòù╬ô├▓┬Ñ
+                        Γò¼├┤Γö£ΓòóΓö£┬½Γò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├½
+                        Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Database      Γò¼├┤Γö£ΓòóΓö£ΓîÉ
+                        Γò¼├┤Γö£ΓòóΓö£ΓîÉ   (SQLite/PG)   Γò¼├┤Γö£ΓòóΓö£ΓîÉ
+                        Γò¼├┤Γö£ΓòóΓö£ΓòóΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£ΓöÉ
 ```
 
-## Γëí╞Æ┬ó├íΓê⌐Γòò├à Tech Stack
+## ╬ô├½├¡Γò₧├åΓö¼├│Γö£├¡╬ô├¬ΓîÉ╬ô├▓├▓Γö£├á Tech Stack
 
 ### Backend
 - **FastAPI** - Modern, fast web framework
@@ -130,34 +132,34 @@ curl -X POST "http://localhost:8000/api/v1/analyze" \
 - **GitHub Actions** - CI/CD pipeline
 - **Redis** - Caching & task queue
 
-## Γëí╞Æ├┤├╝ Project Structure
+## ╬ô├½├¡Γò₧├åΓö£ΓöñΓö£Γò¥ Project Structure
 
 ```
 sentiment-analysis-dashboard/
-╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç backend/                 # FastAPI backend
-╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç app/
-╬ô├╢├⌐   ╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç api/            # API routes
-╬ô├╢├⌐   ╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç core/           # Config & database
-╬ô├╢├⌐   ╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç models/         # Database models
-╬ô├╢├⌐   ╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç services/       # Business logic
-╬ô├╢├⌐   ╬ô├╢├⌐   ╬ô├╢├╢╬ô├╢├ç╬ô├╢├ç utils/          # Utilities
-╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç tests/              # Unit tests
-╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç Dockerfile
-╬ô├╢├⌐   ╬ô├╢├╢╬ô├╢├ç╬ô├╢├ç requirements.txt
-╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç frontend/               # React frontend
-╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç src/
-╬ô├╢├⌐   ╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç components/    # React components
-╬ô├╢├⌐   ╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç hooks/         # Custom hooks
-╬ô├╢├⌐   ╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç services/      # API services
-╬ô├╢├⌐   ╬ô├╢├⌐   ╬ô├╢├╢╬ô├╢├ç╬ô├╢├ç types/         # TypeScript types
-╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç Dockerfile
-╬ô├╢├⌐   ╬ô├╢├╢╬ô├╢├ç╬ô├╢├ç package.json
-╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç docker-compose.yml
-╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç .env.example
-╬ô├╢├╢╬ô├╢├ç╬ô├╢├ç README.md
+Γò¼├┤Γö£ΓòóΓö¼├║Γò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├º backend/                 # FastAPI backend
+Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö¼├║Γò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├º app/
+Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö¼├║Γò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├º api/            # API routes
+Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö¼├║Γò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├º core/           # Config & database
+Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö¼├║Γò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├º models/         # Database models
+Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö¼├║Γò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├º services/       # Business logic
+Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö£ΓòóΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├º utils/          # Utilities
+Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö¼├║Γò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├º tests/              # Unit tests
+Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö¼├║Γò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├º Dockerfile
+Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö£ΓòóΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├º requirements.txt
+Γò¼├┤Γö£ΓòóΓö¼├║Γò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├º frontend/               # React frontend
+Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö¼├║Γò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├º src/
+Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö¼├║Γò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├º components/    # React components
+Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö¼├║Γò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├º hooks/         # Custom hooks
+Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö¼├║Γò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├º services/      # API services
+Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö£ΓòóΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├º types/         # TypeScript types
+Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö¼├║Γò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├º Dockerfile
+Γò¼├┤Γö£ΓòóΓö£ΓîÉ   Γò¼├┤Γö£ΓòóΓö£ΓòóΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├º package.json
+Γò¼├┤Γö£ΓòóΓö¼├║Γò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├º docker-compose.yml
+Γò¼├┤Γö£ΓòóΓö¼├║Γò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├º .env.example
+Γò¼├┤Γö£ΓòóΓö£ΓòóΓò¼├┤Γö£ΓòóΓö£├ºΓò¼├┤Γö£ΓòóΓö£├º README.md
 ```
 
-## Γëí╞Æ├╢┬║ Configuration
+## ╬ô├½├¡Γò₧├åΓö£ΓòóΓö¼Γòæ Configuration
 
 ### Environment Variables
 
@@ -183,7 +185,7 @@ sentiment-analysis-dashboard/
 }
 ```
 
-## Γëí╞Æ┬║┬¼ Testing
+## ╬ô├½├¡Γò₧├åΓö¼ΓòæΓö¼┬╝ Testing
 
 ### Backend Tests
 ```bash
@@ -206,16 +208,16 @@ cd tests
 docker-compose -f docker-compose.test.yml up --abort-on-container-exit
 ```
 
-## Γëí╞Æ├┤├¿ Sample Data
+## ╬ô├½├¡Γò₧├åΓö£ΓöñΓö£┬┐ Sample Data
 
 Example CSV format:
 ```csv
 review_id,product_id,user_id,review_text,review_date,rating,source
-123,SKU-556,usr_98,"Γò¬┬║Γöÿ├ñΓò¬┬½Γò¬┬╗Γöÿ├áΓò¬ΓîÉ Γöÿ├óΓò¬┬║Γöÿ├ÑΓò¬┬¼ Γöÿ├áΓöÿ├áΓò¬┬¼Γò¬┬║Γò¬ΓûôΓò¬ΓîÉ Γöÿ├¬Γöÿ├áΓò¬ΓûÆΓò¬┬¼Γöÿ├ªΓò¬┬┐Γò¬ΓîÉΓò¬├« Γò¬ΓöéΓò¬ΓûÆΓò¬ΓòúΓò¬ΓîÉ Γöÿ├╝Γöÿ├¿ Γò¬┬║Γöÿ├ñΓò¬┬¼Γöÿ├¬Γò¬ΓòíΓöÿ├¿Γöÿ├ñ",2025-01-12,5,website
+123,SKU-556,usr_98,"╬ô├▓┬¼Γö¼Γòæ╬ô├╢├┐Γö£├▒╬ô├▓┬¼Γö¼┬╜╬ô├▓┬¼Γö¼Γòù╬ô├╢├┐Γö£├í╬ô├▓┬¼╬ô├«├ë ╬ô├╢├┐Γö£├│╬ô├▓┬¼Γö¼Γòæ╬ô├╢├┐Γö£├æ╬ô├▓┬¼Γö¼┬╝ ╬ô├╢├┐Γö£├í╬ô├╢├┐Γö£├í╬ô├▓┬¼Γö¼┬╝╬ô├▓┬¼Γö¼Γòæ╬ô├▓┬¼╬ô├╗├┤╬ô├▓┬¼╬ô├«├ë ╬ô├╢├┐Γö£┬¼╬ô├╢├┐Γö£├í╬ô├▓┬¼╬ô├╗├å╬ô├▓┬¼Γö¼┬╝╬ô├╢├┐Γö£┬¬╬ô├▓┬¼Γö¼ΓöÉ╬ô├▓┬¼╬ô├«├ë╬ô├▓┬¼Γö£┬½ ╬ô├▓┬¼╬ô├╢├⌐╬ô├▓┬¼╬ô├╗├å╬ô├▓┬¼╬ô├▓├║╬ô├▓┬¼╬ô├«├ë ╬ô├╢├┐Γö£Γò¥╬ô├╢├┐Γö£┬┐ ╬ô├▓┬¼Γö¼Γòæ╬ô├╢├┐Γö£├▒╬ô├▓┬¼Γö¼┬╝╬ô├╢├┐Γö£┬¼╬ô├▓┬¼╬ô├▓├¡╬ô├╢├┐Γö£┬┐╬ô├╢├┐Γö£├▒",2025-01-12,5,website
 124,SKU-557,usr_99,"The product quality is amazing!",2025-01-13,5,app
 ```
 
-## Γëí╞Æ├£├│ Deployment
+## ╬ô├½├¡Γò₧├åΓö£┬úΓö£Γöé Deployment
 
 ### Docker Compose (Production)
 ```bash
@@ -232,7 +234,7 @@ kubectl apply -f k8s/
 - **GCP**: Use Cloud Run or GKE
 - **Azure**: Use ACI or AKS
 
-## Γëí╞Æ├▒┬Ñ Contributing
+## ╬ô├½├¡Γò₧├åΓö£ΓûÆΓö¼├æ Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
@@ -255,14 +257,14 @@ npm install
 npm run dev
 ```
 
-## Γëí╞Æ├┤┬Ñ API Documentation
+## ╬ô├½├¡Γò₧├åΓö£ΓöñΓö¼├æ API Documentation
 
 Full API documentation is available at:
 - Swagger UI: http://localhost:8000/docs
 - ReDoc: http://localhost:8000/redoc
 - OpenAPI JSON: http://localhost:8000/openapi.json
 
-## Γëí╞Æ├╢├å Security
+## ╬ô├½├¡Γò₧├åΓö£ΓòóΓö£├Ñ Security
 
 - File upload validation (type, size)
 - SQL injection protection via SQLAlchemy
@@ -270,7 +272,7 @@ Full API documentation is available at:
 - Rate limiting on API endpoints
 - Input sanitization
 
-## Γëí╞Æ├╣ΓòæΓê⌐Γòò├à Roadmap
+## ╬ô├½├¡Γò₧├åΓö£Γòú╬ô├▓├ª╬ô├¬ΓîÉ╬ô├▓├▓Γö£├á Roadmap
 
 - [ ] Active learning feedback loop
 - [ ] Additional language support (French, Spanish)
@@ -279,17 +281,17 @@ Full API documentation is available at:
 - [ ] Real-time streaming analysis
 - [ ] Multi-tenant support
 
-## Γëí╞Æ├┤├ñ License
+## ╬ô├½├¡Γò₧├åΓö£ΓöñΓö£├▒ License
 
 This project is licensed under the MIT License - see [LICENSE](LICENSE) file.
 
-## Γëí╞Æ├û├à Acknowledgments
+## ╬ô├½├¡Γò₧├åΓö£├╗Γö£├á Acknowledgments
 
 - [Hugging Face](https://huggingface.co) for transformer models
 - [BERTopic](https://github.com/MaartenGr/BERTopic) for topic modeling
 - [shadcn/ui](https://ui.shadcn.com) for UI components
 
-## Γëí╞Æ├┤┬║ Contact
+## ╬ô├½├¡Γò₧├åΓö£ΓöñΓö¼Γòæ Contact
 
 For questions or support:
 - Email: your.email@example.com
@@ -297,4 +299,4 @@ For questions or support:
 
 ---
 
-**╬ô┬í├ë Star this repository if you find it helpful!**
+**Γò¼├┤Γö¼├¡Γö£├½ Star this repository if you find it helpful!**
