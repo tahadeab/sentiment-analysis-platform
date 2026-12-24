@@ -28,16 +28,6 @@ interface FileUploadProps {
   error: string | null;
 }
 
-const ALLOWED_TYPES = [
-  'text/csv',
-  'application/json',
-  'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
-  'application/vnd.ms-excel',
-  'application/pdf',
-  'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
-  'text/plain',
-];
-
 const ALLOWED_EXTENSIONS = '.csv, .json, .xlsx, .xls, .pdf, .docx, .txt';
 
 export function FileUpload({
@@ -114,14 +104,6 @@ export function FileUpload({
     setShowPreview(false);
   };
 
-  // File type validation is handled during upload
-  // eslint-disable-next-line @typescript-eslint/no-unused-vars
-  const _isValidFileType = (file: File): boolean => {
-    return ALLOWED_TYPES.includes(file.type) || 
-      ALLOWED_EXTENSIONS.split(', ').some(ext => 
-        file.name.toLowerCase().endsWith(ext)
-      );
-  };
 
   return (
     <Card className="w-full">
