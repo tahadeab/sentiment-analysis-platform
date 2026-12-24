@@ -1,0 +1,26 @@
+name: Backend CI
+
+on:
+  push:
+    branches: [main]
+    paths: ["backend/**", ".github/workflows/backend-ci.yml"]
+  pull_request:
+    paths: ["backend/**", ".github/workflows/backend-ci.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Syntax check
+        run: python -m compileall -q backend/app backend/tests
+      - name: Verify dependency manifest
+        run: |
+          python -c "import pathlib; reqs=[l.strip() for l in pathlib.Path('backend/requirements.txt').read_text().splitlines() if l.strip() and not l.startswith('#')]; print(f'{len(reqs)} pinned requirements'); assert len(reqs) > 0"
