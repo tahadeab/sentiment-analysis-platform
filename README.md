@@ -4,6 +4,7 @@
 
 [![Frontend CI](https://github.com/tahadeab/sentiment-analysis-platform/actions/workflows/frontend-ci.yml/badge.svg)](https://github.com/tahadeab/sentiment-analysis-platform/actions/workflows/frontend-ci.yml)
 [![Backend CI](https://github.com/tahadeab/sentiment-analysis-platform/actions/workflows/backend-ci.yml/badge.svg)](https://github.com/tahadeab/sentiment-analysis-platform/actions/workflows/backend-ci.yml)
+[![CodeQL](https://github.com/tahadeab/sentiment-analysis-platform/actions/workflows/codeql.yml/badge.svg)](https://github.com/tahadeab/sentiment-analysis-platform/actions/workflows/codeql.yml)
 
 [![Docker](https://img.shields.io/badge/docker-ready-blue.svg)](Dockerfile)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
