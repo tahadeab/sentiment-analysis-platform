@@ -10,6 +10,8 @@
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/tahadeab/sentiment-analysis-platform/releases)
 
+> **In 30 seconds:** upload or stream Arabic/English customer reviews and get sentiment classification, BERTopic topics, keyword extraction, time-series trends and charts (FastAPI · React · Transformers · BERTopic). **Run it:** `cp .env.example .env`, then start the backend and frontend as shown in Quick Start.
+
 A powerful, interactive dashboard for sentiment analysis and topic modeling on customer reviews. Built with **FastAPI**, **React**, **Transformers**, and **BERTopic**.
 
 ## ✨ Features
@@ -49,7 +51,7 @@ A powerful, interactive dashboard for sentiment analysis and topic modeling on c
 
 ```bash
 # Clone the repository
-git clone https://github.com/tahadeab/sentiment-analysis-dashboard.git
+git clone https://github.com/tahadeab/sentiment-analysis-platform.git
 cd sentiment-analysis-dashboard
 
 # Copy environment file
